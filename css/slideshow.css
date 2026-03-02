@@ -71,7 +71,7 @@
   display: inline-block;
   cursor: pointer;
   border: 2px solid var(--dark-red);
-  transition: all 0.3s ease;
+  transition: all 0.7s ease;
   position: relative;
 }
 
