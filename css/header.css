@@ -1,0 +1,96 @@
+/*HEADER — Navigasi & Tombol Keranjang*/
+
+header {
+  background: linear-gradient(
+    135deg,
+    var(--brunswick-green) 0%,
+    var(--forest-green) 100%
+  );
+  color: var(--peach-yellow);
+  padding: 1rem;
+  border-bottom: 5px solid var(--dark-red);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2.5rem;
+  letter-spacing: 3px;
+  text-shadow: 3px 3px 0 var(--dark-red);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo::before {
+  content: "🍚";
+  font-size: 2rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--peach-yellow);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: all 0.3s;
+  border: 2px solid transparent;
+  padding: 0.5rem 1rem;
+}
+
+nav a:hover {
+  border: 2px solid var(--peach-yellow);
+  background: rgba(249, 221, 156, 0.1);
+  transform: rotate(-2deg);
+}
+
+/* Tombol Keranjang */
+.cart-btn {
+  background: var(--off-red);
+  color: white;
+  border: 3px solid var(--dark-red);
+  padding: 0.8rem 1.5rem;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transform: rotate(-3deg);
+  transition: all 0.3s;
+  box-shadow: 4px 4px 0 var(--dark-red);
+  position: relative;
+}
+
+.cart-btn:hover {
+  transform: rotate(0deg) scale(1.05);
+  box-shadow: 6px 6px 0 var(--dark-red);
+}
+
+.cart-count {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background: var(--peach-yellow);
+  color: var(--dark-red);
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  border: 2px solid var(--dark-red);
+}

@@ -1,0 +1,165 @@
+/*PRODUK — Kartu Menu & Warna Nasi*/
+
+.products-section {
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+}
+
+.section-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 3rem;
+  text-align: center;
+  color: var(--dark-red);
+  margin-bottom: 2rem;
+  position: relative;
+  display: inline-block;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0 2rem;
+}
+
+.section-title::before,
+.section-title::after {
+  content: "✦";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--forest-green);
+  font-size: 1.5rem;
+}
+
+.section-title::before {
+  left: 0;
+}
+
+.section-title::after {
+  right: 0;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.product-card {
+  background: white;
+  border: 4px solid var(--forest-green);
+  padding: 1.5rem;
+  position: relative;
+  transition: all 0.3s;
+  box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.1);
+}
+
+.product-card::before {
+  content: "BEST SELLER";
+  position: absolute;
+  top: -12px;
+  right: -10px;
+  background: var(--off-red);
+  color: white;
+  font-size: 0.7rem;
+  padding: 0.3rem 0.8rem;
+  transform: rotate(15deg);
+  font-weight: bold;
+  border: 2px solid var(--dark-red);
+  display: none;
+}
+
+.product-card.featured::before {
+  display: block;
+}
+
+.product-card:hover {
+  transform: translateY(-5px) rotate(1deg);
+  box-shadow: 10px 10px 0 rgba(0, 0, 0, 0.15);
+}
+
+.product-image {
+  width: 100%;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 5rem;
+  border: 3px dashed var(--forest-green);
+  margin-bottom: 1rem;
+  background: white;
+}
+
+.product-name {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2rem;
+  color: var(--brunswick-green);
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.product-desc {
+  font-size: 0.9rem;
+  color: var(--brown);
+  margin-bottom: 1rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.product-price {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--off-red);
+  margin-bottom: 1rem;
+  font-family: "Courier Prime", monospace;
+  text-align: center;
+}
+
+.add-to-cart {
+  width: 100%;
+  background: var(--forest-green);
+  color: white;
+  border: 3px solid var(--brunswick-green);
+  padding: 1rem;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.add-to-cart:hover {
+  background: var(--off-red);
+  border-color: var(--dark-red);
+  transform: scale(1.02);
+}
+
+/* Warna Background Kartu per Jenis Nasi */
+.nasi-merah {
+  background: linear-gradient(135deg, #8b0000, #dc143c) !important;
+}
+
+.nasi-kuning {
+  background: linear-gradient(135deg, #ffd700, #ffa500) !important;
+}
+
+.nasi-ijo {
+  background: linear-gradient(135deg, #228b22, #32cd32) !important;
+}
+
+/* Efek Vintage */
+.vintage-border {
+  position: relative;
+}
+
+.vintage-border::after {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  right: -5px;
+  bottom: -5px;
+  background: rgba(0, 0, 0, 0.1);
+  z-index: -1;
+}

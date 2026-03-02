@@ -1,0 +1,313 @@
+/*MODAL — Varian Isian & Keranjang Belanja*/
+
+/* ---- Wrapper Modal ---- */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.modal.active {
+  display: flex;
+}
+
+.modal-content {
+  background: var(--cream);
+  border: 5px solid var(--dark-red);
+  max-width: 600px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 10px 10px 0 rgba(0, 0, 0, 0.3);
+}
+
+.modal-header {
+  background: var(--brunswick-green);
+  color: var(--peach-yellow);
+  padding: 1.5rem;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close-btn {
+  background: var(--off-red);
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  border: 2px solid var(--dark-red);
+  font-family: "Courier Prime", monospace;
+}
+
+/* ---- Modal Varian ---- */
+.variant-modal-content {
+  max-width: 500px;
+}
+
+.variant-body {
+  padding: 2rem;
+  background: var(--cream);
+}
+
+.variant-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.5rem;
+  color: var(--brunswick-green);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.variant-options {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.variant-option {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  background: white;
+  border: 3px solid var(--forest-green);
+  cursor: pointer;
+  transition: all 0.3s;
+  font-family: "Courier Prime", monospace;
+  font-size: 1.1rem;
+}
+
+.variant-option:hover {
+  background: var(--peach-yellow);
+  transform: translateX(5px);
+}
+
+.variant-option input[type="radio"] {
+  margin-right: 1rem;
+  width: 20px;
+  height: 20px;
+  accent-color: var(--forest-green);
+}
+
+.variant-option.selected {
+  background: var(--forest-green);
+  color: white;
+  border-color: var(--brunswick-green);
+}
+
+.variant-quantity {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: white;
+  border: 2px dashed var(--forest-green);
+}
+
+.variant-quantity label {
+  font-weight: bold;
+  color: var(--brunswick-green);
+}
+
+.variant-quantity input {
+  width: 60px;
+  padding: 0.5rem;
+  font-size: 1.2rem;
+  text-align: center;
+  border: 2px solid var(--forest-green);
+  font-family: "Courier Prime", monospace;
+}
+
+.add-variant-btn {
+  width: 100%;
+  background: var(--off-red);
+  color: white;
+  border: 3px solid var(--dark-red);
+  padding: 1rem;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-transform: uppercase;
+}
+
+.add-variant-btn:hover {
+  background: var(--dark-red);
+  transform: scale(1.02);
+}
+
+.add-variant-btn:disabled {
+  background: #ccc;
+  border-color: #999;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ---- Modal Keranjang ---- */
+.cart-items {
+  padding: 1.5rem;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: white;
+  margin-bottom: 0.5rem;
+  border: 2px solid var(--forest-green);
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-item-info h4 {
+  font-family: "Bebas Neue", sans-serif;
+  color: var(--brunswick-green);
+  font-size: 1.3rem;
+  margin-bottom: 0.3rem;
+}
+
+.cart-item-variant {
+  color: var(--forest-green);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.cart-item-price {
+  color: var(--off-red);
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.qty-btn {
+  background: var(--peach-yellow);
+  border: 2px solid var(--forest-green);
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  color: var(--brunswick-green);
+  font-family: "Courier Prime", monospace;
+  font-size: 1rem;
+}
+
+.remove-btn {
+  background: var(--off-red);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-family: "Courier Prime", monospace;
+  border: 2px solid var(--dark-red);
+  font-size: 0.9rem;
+}
+
+/* ---- Total & Checkout ---- */
+.cart-total {
+  background: var(--peach-yellow);
+  padding: 1.5rem;
+  text-align: center;
+  border-top: 4px solid var(--forest-green);
+}
+
+/* Input Nama Pembeli */
+.buyer-name-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.buyer-name-field label {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.2rem;
+  color: var(--brunswick-green);
+  letter-spacing: 1px;
+}
+
+.buyer-name-field input {
+  padding: 0.8rem 1rem;
+  border: 3px solid var(--forest-green);
+  font-family: "Courier Prime", monospace;
+  font-size: 1rem;
+  background: white;
+  color: var(--brown);
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.buyer-name-field input:focus {
+  border-color: var(--brunswick-green);
+  box-shadow: 3px 3px 0 rgba(26, 71, 52, 0.2);
+}
+
+.buyer-name-field input::placeholder {
+  color: #aaa;
+  font-style: italic;
+}
+
+.total-price {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2.5rem;
+  color: var(--dark-red);
+  margin-bottom: 1rem;
+}
+
+.checkout-options {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.checkout-btn {
+  padding: 1rem;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.3rem;
+  cursor: pointer;
+  border: 3px solid;
+  transition: all 0.3s;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  width: 100%;
+}
+
+.checkout-main-btn {
+  background: var(--off-red);
+  color: white;
+  border-color: var(--dark-red);
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+}
+
+.checkout-main-btn:hover {
+  background: var(--dark-red);
+  transform: scale(1.02);
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.2);
+}

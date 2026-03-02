@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Warung Nasi Tradisional - Nasi Merah, Kuning, Ijo</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@400;700&family=Courier+Prime:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS Modular -->
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/slideshow.css" />
+    <link rel="stylesheet" href="css/products.css" />
+    <link rel="stylesheet" href="css/modal.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="header-content">
+        <div class="logo">WARUNG NASI JADUL</div>
+        <nav>
+          <ul>
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#products">Produk</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#contact">Kontak</a></li>
+          </ul>
+        </nav>
+        <button class="cart-btn" onclick="toggleCart()">
+          KERANJANG
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>NASI MERAH • KUNING • IJO</h1>
+        <p>Rasa Autentik Sejak 1985 • Pengiriman Seluruh Indonesia</p>
+        <div class="stamp">ORIGINAL RECIPE</div>
+      </div>
+    </section>
+
+    <!-- Slideshow Promo -->
+    <div class="slideshow-container">
+      <div class="slide">
+        <div class="slide-content">
+          <h2>PROMO TAHUN BARU</h2>
+          <p>
+            Diskon 20% untuk pembelian 3 item atau lebih! Berlaku hingga 5
+            Januari 2025.
+          </p>
+        </div>
+      </div>
+      <div class="slide">
+        <div class="slide-content">
+          <h2>GRATIS ONGKIR</h2>
+          <p>
+            Pengiriman gratis untuk area Surakarta dan sekitarnya dengan minimal
+            pembelian Rp100.000
+          </p>
+        </div>
+      </div>
+      <div class="slide">
+        <div class="slide-content">
+          <h2>PAKET HEMAT</h2>
+          <p>Beli 5 Nasi Box gratis 1 Teh Manis Hangat!</p>
+        </div>
+      </div>
+      <div class="slide-dots">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+      </div>
+    </div>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+      <h2 class="section-title">MENU UNGGULAN</h2>
+      <div class="products-grid" id="productsGrid">
+        <!-- Produk di-render oleh js/products.js -->
+      </div>
+    </section>
+
+    <!-- Modal Pilih Varian -->
+    <div class="modal" id="variantModal">
+      <div class="modal-content variant-modal-content">
+        <div class="modal-header">
+          <span>PILIH VARIAN ISIAN</span>
+          <button class="close-btn" onclick="closeVariantModal()">×</button>
+        </div>
+        <div class="variant-body" id="variantBody">
+          <!-- Di-render oleh js/modal.js -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal Keranjang Belanja -->
+    <div class="modal" id="cartModal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <span>KERANJANG BELANJA</span>
+          <button class="close-btn" onclick="toggleCart()">×</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+          <!-- Di-render oleh js/cart.js -->
+        </div>
+        <div class="cart-total">
+          <div class="buyer-name-field">
+            <label for="buyerName">Nama Pembeli:</label>
+            <input
+              type="text"
+              id="buyerName"
+              placeholder="Masukkan nama Anda..."
+              maxlength="100"
+            />
+          </div>
+          <div class="total-price" id="totalPrice">Total: Rp0</div>
+          <div class="checkout-options">
+            <button
+              class="checkout-btn checkout-main-btn"
+              onclick="checkoutSpreadsheet()"
+            >
+              CHECKOUT
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+      <div class="footer-content">
+        <div class="footer-logo">WARUNG NASI JADUL</div>
+        <p>Jl. Slamet Riyadi No. 123, Surakarta, Jawa Tengah</p>
+        <p>Telp: 0271-123456 | WhatsApp: 0812-3456-7890</p>
+        <div class="social-links">
+          <a href="#">f</a>
+          <a href="#">ig</a>
+          <a href="#">tw</a>
+        </div>
+        <p style="margin-top: 1rem; font-size: 0.9rem">
+          © 2025 Warung Nasi Jadul. Selera Nostalgia.
+        </p>
+      </div>
+    </footer>
+
+    <!-- JavaScript Modular (urutan loading penting) -->
+    <script src="js/config.js"></script>
+    <script src="js/slideshow.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/checkout.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

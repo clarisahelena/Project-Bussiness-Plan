@@ -1,0 +1,87 @@
+/*SLIDESHOW — Banner Promo*/
+
+.slideshow-container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  position: relative;
+  border: 5px solid var(--dark-red);
+  box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.2);
+  background: white;
+  overflow: hidden;
+}
+
+.slide {
+  display: none;
+  padding: 2rem;
+  text-align: center;
+  background: var(--peach-yellow);
+  min-height: 300px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.slide.active {
+  display: flex;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.slide h2 {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 3rem;
+  color: var(--off-red);
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 0 var(--dark-red);
+}
+
+.slide-content {
+  background: white;
+  padding: 2rem;
+  border: 3px solid var(--forest-green);
+  transform: rotate(-1deg);
+  max-width: 600px;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.1);
+}
+
+.slide-dots {
+  text-align: center;
+  padding: 1rem;
+  background: var(--brunswick-green);
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dot {
+  height: 15px;
+  width: 15px;
+  background-color: var(--peach-yellow);
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+  border: 2px solid var(--dark-red);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.dot:hover {
+  background-color: var(--off-red);
+  transform: scale(1.2);
+}
+
+.dot.active {
+  background-color: var(--off-red);
+  transform: scale(1.3);
+  box-shadow: 0 0 10px rgba(233, 12, 0, 0.5);
+}
